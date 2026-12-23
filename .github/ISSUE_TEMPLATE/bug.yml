@@ -1,0 +1,41 @@
+name: แจ้งปัญหา
+description: แอปทำงานผิด อ่านสลิปผิด หรือติดตั้งไม่ได้
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **หน้านี้ทุกคนเห็นได้** อย่าแนบสลิปจริงหรือภาพที่เห็นชื่อ เลขบัญชี หรือยอดเงิน
+        ถ้าต้องส่งข้อมูลส่วนตัว เขียนมาที่ phirapon.app.contact@gmail.com
+  - type: textarea
+    id: what
+    attributes:
+      label: เกิดอะไรขึ้น
+      description: ทำอะไรอยู่ เห็นอะไร และคิดว่าควรเป็นอย่างไร
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: เวอร์ชันแอป
+      placeholder: 1.17.4
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: รุ่นมือถือและเวอร์ชัน Android
+      placeholder: Samsung Galaxy A55, Android 16
+    validations:
+      required: true
+  - type: input
+    id: bank
+    attributes:
+      label: ธนาคารของสลิป (ถ้าเกี่ยวกับการอ่านสลิป)
+  - type: checkboxes
+    id: private
+    attributes:
+      label: ก่อนส่ง
+      options:
+        - label: ไม่มีข้อมูลส่วนตัวหรือสลิปจริงในข้อความและภาพ
+          required: true

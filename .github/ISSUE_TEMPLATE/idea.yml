@@ -1,0 +1,10 @@
+name: เสนอไอเดีย
+description: อยากให้แอปทำอะไรได้เพิ่ม
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: อยากให้แอปทำอะไร และจะช่วยเรื่องไหน
+    validations:
+      required: true
